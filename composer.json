@@ -1,0 +1,35 @@
+{
+    "name": "sumaiazaman/laravel-acronym-pluralizer",
+    "description": "Fix Laravel pluralizer for uppercase acronyms (CD → CDs, not CDS)",
+    "keywords": ["laravel", "pluralizer", "acronym", "inflector", "str"],
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Sumaia Zaman",
+            "email": "saktar50.cse@gmail.com"
+        }
+    ],
+    "require": {
+        "php": "^8.2",
+        "illuminate/support": "^11.0|^12.0"
+    },
+    "require-dev": {
+        "orchestra/testbench": "^9.0|^10.0",
+        "phpunit/phpunit": "^11.0|^12.0"
+    },
+    "autoload": {
+        "classmap": [
+            "src/"
+        ]
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "SumaiaZaman\\AcronymPluralizer\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": "vendor/bin/phpunit"
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true
+}
